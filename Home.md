@@ -16,6 +16,10 @@ Here's a list of commands!
 * **`** push 0 if stage_a > stage_b otherwise push 1
 * **_** Horizontal if, if current memory location is 0, change direction to right, otherwise change direction to left
 * **|** Vertical if, if current memory location is 0, change direction to down, otherwise change direction to up
+* **w** Pipe (w, s, e), inverts direction if from north, turn left if current cell is <= 0, otherwise turn right
+* **x** Pipe (w, n, e), inverts direction if from south, turn left if current cell is <= 0, otherwise turn right
+* **y** Pipe (n, s, e), inverts direction if from west, turn left if current cell is <= 0, otherwise turn right
+* **z** Pipe (w, s, n), inverts direction if from east, turn left if current cell is <= 0, otherwise turn right
 * **(** move memory position left
 * **)** move memory position right
 * **:** Shift stage with current memory
